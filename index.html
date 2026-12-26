@@ -1,232 +1,127 @@
-<!DOCTYPE html>
-<html lang="th">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#17365d">
-<title>ผู้ช่วยคำนวณภาษี | ประเมินภาษีเบื้องต้น</title>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>ตุ๊กตุ๊กซิ่ง TukTuk Rush</title>
+<meta name="claude:search" content="เกมอาร์เคดขับรถตุ๊กตุ๊กมองจากด้านบน รับผู้โดยสารและส่งให้ทันเวลา ทำคอมโบจากการเฉียดรถและดริฟต์ บรรยากาศเมืองไทยยามค่ำ แนวคล้าย Crazy Taxi">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#17365d;--navy2:#102744;--blue:#245b91;--ink:#1d2939;--muted:#667085;--line:#e4e9f0;--bg:#f4f7fb;--white:#fff;--green:#18794e;--red:#b42318;--shadow:0 8px 28px rgba(16,39,68,.07)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.topbar{background:var(--navy2);color:white;padding:12px max(20px,calc((100% - 1180px)/2));display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.04em}.seal{width:38px;height:38px;border:1px solid #91a9c3;border-radius:50%;display:grid;place-items:center;font-size:18px}.topnote{font-size:12px;color:#d6e1ed}.hero{background:linear-gradient(120deg,#17365d,#245b91);color:white;padding:34px 20px 42px}.hero-inner{max-width:1180px;margin:auto}.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#c8d9eb;font-weight:700}.hero h1{font-size:clamp(27px,4vw,40px);line-height:1.15;margin:8px 0}.hero p{max-width:680px;color:#e2eaf3;margin:10px 0 0}.wrap{max-width:1180px;margin:-20px auto 60px;padding:0 20px}.notice{background:#fff8e8;border:1px solid #f0d9a7;color:#624b1f;padding:13px 16px;border-radius:10px;font-size:13px;margin-bottom:20px}.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:20px}.sidebar,.panel,.stat{background:white;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}.sidebar{padding:12px;height:max-content;position:sticky;top:15px}.navbtn{width:100%;display:flex;gap:11px;align-items:center;border:0;background:transparent;color:#475467;padding:12px;border-radius:9px;text-align:left;margin:2px 0;font-weight:600}.navbtn.active,.navbtn:hover{background:#edf3fa;color:var(--navy)}.navicon{width:22px;text-align:center}.content{min-width:0}.page{display:none}.page.active{display:block}.panel{padding:22px;margin-bottom:18px}.panel h2{font-size:19px;margin:0 0 5px;color:var(--navy)}.sub{color:var(--muted);font-size:13px;margin:0 0 20px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:650;color:#344054}.field small{font-size:11px;color:var(--muted)}input,select{width:100%;border:1px solid #cfd7e2;border-radius:8px;padding:11px 12px;background:#fff;color:var(--ink);outline:none}input:focus,select:focus{border-color:#4d83b8;box-shadow:0 0 0 3px #dceaf8}.inputwrap{position:relative}.inputwrap span{position:absolute;left:12px;top:10px;color:#667085}.inputwrap input{padding-left:28px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{border:1px solid #cbd5e1;background:white;color:var(--navy);padding:10px 15px;border-radius:8px;font-weight:700}.btn.primary{background:var(--navy);border-color:var(--navy);color:white}.btn:hover{filter:brightness(.96)}.resultgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}.stat{padding:16px;box-shadow:none}.stat span{font-size:12px;color:var(--muted);display:block}.stat strong{font-size:22px;color:var(--navy);display:block;margin-top:5px;overflow-wrap:anywhere}.resultbox{background:#f0f5fa;border:1px solid #d9e5f0;border-radius:12px;padding:18px;margin-top:18px}.resultbox h3{margin:0 0 8px;color:var(--navy);font-size:16px}.resultline{display:flex;justify-content:space-between;gap:15px;padding:7px 0;border-bottom:1px solid #dce5ed}.resultline:last-child{border:0;font-weight:750}.positive{color:var(--green)}.negative{color:var(--red)}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:11px;border-bottom:1px solid var(--line)}th{background:#f7f9fc;color:#475467}.receipt-tools{display:flex;gap:10px;flex-wrap:wrap}.uploadbox{border:1.5px dashed #aebdce;border-radius:12px;padding:25px;text-align:center;background:#f9fbfd}.uploadbox .camera{font-size:30px}.receipt-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:13px;margin-top:18px}.receipt{border:1px solid var(--line);border-radius:11px;overflow:hidden;background:white}.receipt img{width:100%;height:145px;object-fit:cover;background:#eef2f6}.receipt-body{padding:12px}.receipt-body strong{display:block}.receipt-body small{color:var(--muted)}.receipt-body button{margin-top:8px}.empty{text-align:center;color:var(--muted);padding:28px;border:1px dashed var(--line);border-radius:10px}.pill{display:inline-block;background:#edf3fa;color:var(--navy);padding:3px 8px;border-radius:20px;font-size:11px;font-weight:700}.footer{max-width:1180px;margin:0 auto;padding:0 20px 35px;color:var(--muted);font-size:12px}.footer a{color:var(--blue)}.mobilehead{display:none}.hidden{display:none!important}
-@media(max-width:800px){.layout{grid-template-columns:1fr}.sidebar{position:static;display:flex;overflow:auto;gap:4px}.navbtn{white-space:nowrap;width:auto}.navbtn span:last-child{display:none}.resultgrid{grid-template-columns:1fr}.topnote{display:none}}
-@media(max-width:560px){.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.panel{padding:16px}.hero{padding:27px 18px 35px}.wrap{padding:0 12px}.sidebar{padding:6px}.navbtn{padding:10px}.stat strong{font-size:20px}}
-@media print{.topbar,.hero,.sidebar,.notice,.actions,.footer,.uploadbox,.receipt-tools{display:none!important}.wrap{margin:0;padding:0}.layout{display:block}.panel,.stat{box-shadow:none;break-inside:avoid}.page{display:none!important}#summary.page{display:block!important}}
+:root{color-scheme:dark;--bg:#1b1635;--ink:#fff6e0;--hot:#ff4f8b;--go:#ffd23f;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:Mitr,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
+#wrap{position:relative;height:100%}
+canvas{width:100%;height:100%;display:block}
+#hud{position:absolute;top:8px;left:12px;right:12px;display:flex;justify-content:space-between;font-size:18px;text-shadow:0 2px 0 #000;pointer-events:none}
+#msg{position:absolute;top:44px;width:100%;text-align:center;color:var(--go);text-shadow:0 2px 0 #000;pointer-events:none}
+#menu{position:absolute;inset:0;background:#1b1635ee;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+h1{font-size:clamp(34px,9vw,64px);margin:0;color:var(--go);text-shadow:4px 4px 0 var(--hot)}
+button{font:600 18px Mitr,sans-serif;border:0;border-radius:12px;background:var(--go);color:#1b1635;padding:12px 28px;cursor:pointer}
+.pad{position:absolute;bottom:14px;display:none;gap:10px}
+.pad button{width:76px;height:76px;padding:0;background:#fff6e0bb}
+.touch .pad{display:flex}
+.pad [data-k=b]{background:#ff4f8b}
+.pad:last-of-type{width:162px;flex-wrap:wrap;justify-content:flex-end}
 </style>
-</head>
-<body>
-<header class="topbar">
-  <div class="brand"><div class="seal">§</div><div>ผู้ช่วยคำนวณภาษี<br><small style="font-weight:400;color:#c9d7e5">ระบบประเมินภาษีส่วนบุคคล</small></div></div>
-  <div class="topnote">เครื่องมืออิสระเพื่อการศึกษา · ปีภาษี 2026</div>
-</header>
-<section class="hero"><div class="hero-inner">
-  <div class="eyebrow">การเงินส่วนบุคคล • สหรัฐอเมริกา</div>
-  <h1>ประเมินภาษีของคุณได้ง่ายขึ้น</h1>
-  <p>จัดระเบียบรายได้ ประเมินภาษีเงินได้รัฐบาลกลาง และเก็บภาพใบเสร็จไว้ในที่เดียว ใช้งานง่าย</p>
-</div></section>
-<main class="wrap">
-  <div class="notice"><strong>ข้อควรทราบ:</strong> เว็บไซต์นี้เป็นเครื่องมือประเมินภาษีอิสระ ไม่ใช่เว็บไซต์ของ IRS ไม่ใช่แบบยื่นภาษี คำแนะนำทางกฎหมาย หรือบริการชำระเงิน คำนวณเฉพาะภาษีเงินได้รัฐบาลกลางทั่วไป และไม่ครอบคลุมเครดิตภาษี ค่าลดหย่อนพิเศษ ภาษีประกอบอาชีพอิสระ ภาษีมลรัฐ ภาษี AMT หรือภาษีประเภทอื่นทั้งหมด โปรดตรวจสอบข้อมูลกับ IRS หรือผู้เชี่ยวชาญด้านภาษี</div>
-  <div class="layout">
-    <nav class="sidebar" aria-label="Main navigation">
-      <button class="navbtn active" data-page="calculator"><span class="navicon">▦</span><span>คำนวณภาษี</span></button>
-      <button class="navbtn" data-page="receipts"><span class="navicon">▣</span><span>จัดการใบเสร็จ</span></button>
-      <button class="navbtn" data-page="summary"><span class="navicon">▤</span><span>สรุปภาษี</span></button>
-      <button class="navbtn" data-page="guidance"><span class="navicon">ⓘ</span><span>คำแนะนำ</span></button>
-    </nav>
-    <div class="content">
-      <section class="page active" id="calculator">
-        <div class="panel">
-          <h2>เครื่องมือประเมินภาษีเงินได้รัฐบาลกลาง</h2><p class="sub">กรอกจำนวนเงินต่อปีเป็นดอลลาร์สหรัฐ (USD) จากนั้นกดปุ่มคำนวณเพื่อดูผลประมาณการ</p>
-          <div class="grid">
-            <div class="field"><label for="taxYear">ปีภาษี</label><select id="taxYear"><option value="2026" selected>2026</option></select><small>โดยทั่วไป ปีภาษี 2026 จะยื่นแบบในปี 2027</small></div>
-            <div class="field"><label for="status">สถานะการยื่นภาษี</label><select id="status"><option value="single">โสด</option><option value="mfj">สมรสและยื่นร่วมกัน</option><option value="mfs">สมรสแต่ยื่นแยกกัน</option><option value="hoh">หัวหน้าครัวเรือน</option><option value="qss">คู่สมรสที่ยังมีชีวิตอยู่และเข้าเกณฑ์</option></select></div>
-            <div class="field"><label for="income">รายได้ต่อปีก่อนหักรายการปรับปรุง</label><div class="inputwrap"><span>$</span><input id="income" type="number" min="0" step="0.01" value="60000"></div></div>
-            <div class="field"><label for="adjustments">รายการปรับปรุงรายได้ (ประมาณการ)</label><div class="inputwrap"><span>$</span><input id="adjustments" type="number" min="0" step="0.01" value="0"></div><small>กรอกเฉพาะรายการปรับปรุงรายได้ที่คุณมีสิทธิ์ใช้</small></div>
-            <div class="field"><label for="deductionType">วิธีหักค่าลดหย่อน</label><select id="deductionType"><option value="standard">ค่าลดหย่อนมาตรฐาน (ปี 2026)</option><option value="itemized">ค่าลดหย่อนตามรายการ (ประมาณการ)</option></select></div>
-            <div class="field" id="itemizedField" style="display:none"><label for="itemized">ค่าลดหย่อนตามรายการโดยประมาณ</label><div class="inputwrap"><span>$</span><input id="itemized" type="number" min="0" step="0.01" value="0"></div></div>
-            <div class="field"><label for="credits">เครดิตภาษีที่ไม่สามารถขอคืนได้ (ประมาณการ)</label><div class="inputwrap"><span>$</span><input id="credits" type="number" min="0" step="0.01" value="0"></div><small>อย่ารวมเครดิตภาษีที่สามารถขอคืนได้ในช่องนี้</small></div>
-            <div class="field"><label for="withheld">ภาษีเงินได้รัฐบาลกลางที่ถูกหักหรือชำระไว้แล้ว</label><div class="inputwrap"><span>$</span><input id="withheld" type="number" min="0" step="0.01" value="4500"></div></div>
-          </div>
-          <div class="actions"><button class="btn primary" id="calculate">คำนวณภาษีโดยประมาณ</button><button class="btn" id="reset">ล้างข้อมูล</button></div>
-          <div id="calcError" role="alert" class="hidden" style="color:#b42318;margin-top:12px"></div>
-        </div>
-        <div class="panel" id="resultPanel">
-          <h2>ผลการประเมิน</h2><p class="sub">ผลการคำนวณจะแสดงที่นี่</p>
-          <div class="resultgrid">
-            <div class="stat"><span>รายได้ที่ต้องเสียภาษี</span><strong id="taxableOut">—</strong></div>
-            <div class="stat"><span>ภาษีเงินได้รัฐบาลกลางโดยประมาณ</span><strong id="taxOut">—</strong></div>
-            <div class="stat"><span>ยอดภาษีคงเหลือโดยประมาณ</span><strong id="balanceOut">—</strong></div>
-          </div>
-          <div class="resultbox">
-            <h3>รายละเอียดการคำนวณ</h3>
-            <div class="resultline"><span>รายได้รวม</span><strong id="grossLine">—</strong></div>
-            <div class="resultline"><span>รายได้รวมหลังปรับปรุง (แบบย่อ)</span><strong id="agiLine">—</strong></div>
-            <div class="resultline"><span>ค่าลดหย่อนที่ใช้</span><strong id="deductionLine">—</strong></div>
-            <div class="resultline"><span>ภาษีก่อนหักเครดิต</span><strong id="beforeCreditLine">—</strong></div>
-            <div class="resultline"><span>เครดิตภาษีที่กรอก</span><strong id="creditLine">—</strong></div>
-            <div class="resultline"><span>ภาษีหลังหักเครดิต</span><strong id="afterCreditLine">—</strong></div>
-            <div class="resultline"><span>ภาษีที่ถูกหัก / ชำระไว้แล้ว</span><strong id="withheldLine">—</strong></div>
-            <div class="resultline"><span>ยอดประมาณการ</span><strong id="balanceLine">—</strong></div>
-          </div>
-          <p class="sub" style="margin:13px 0 0">ยอดคงเหลือเป็นบวกอาจหมายถึงยอดที่อาจต้องชำระเพิ่ม ส่วนยอดติดลบอาจหมายถึงการชำระเกิน ตัวเลขนี้ไม่ใช่ยอดคืนภาษีหรือยอดค้างชำระอย่างเป็นทางการ</p>
-        </div>
-      </section>
-
-      <section class="page" id="receipts">
-        <div class="panel">
-          <h2>ระบบจัดการใบเสร็จ</h2><p class="sub">ถ่ายภาพด้วยกล้องของอุปกรณ์หรือเลือกรูปภาพที่มีอยู่ ภาพจะถูกจัดเก็บไว้ในเบราว์เซอร์บนอุปกรณ์นี้</p>
-          <div class="uploadbox">
-            <div class="camera">▧</div><strong>เพิ่มภาพใบเสร็จ</strong><p class="sub" style="margin:5px 0 14px">ถ่ายภาพให้ชัดเจนและอ่านได้ หลีกเลี่ยงการอัปโหลดเอกสารที่มีข้อมูลประจำตัวหรือข้อมูลธนาคารที่ละเอียดอ่อน</p>
-            <div class="receipt-tools" style="justify-content:center">
-              <label class="btn primary" for="cameraInput">ถ่ายภาพ</label>
-              <label class="btn" for="fileInput">อัปโหลดรูปภาพ</label>
-              <input class="hidden" id="cameraInput" type="file" accept="image/*" capture="environment">
-              <input class="hidden" id="fileInput" type="file" accept="image/*">
-            </div>
-          </div>
-          <div id="receiptForm" class="hidden" style="margin-top:18px">
-            <div class="grid">
-              <div class="field"><label for="rName">ชื่อร้านค้า / รายละเอียด</label><input id="rName" placeholder="เช่น อุปกรณ์สำนักงาน"></div>
-              <div class="field"><label for="rวันที่">วันที่บนใบเสร็จ</label><input id="rวันที่" type="date"></div>
-              <div class="field"><label for="rจำนวนเงิน">จำนวนเงิน (USD)</label><input id="rจำนวนเงิน" type="number" min="0" step=".01" placeholder="0.00"></div>
-              <div class="field"><label for="rหมวดหมู่">หมวดหมู่</label><select id="rหมวดหมู่"><option>ทั่วไป</option><option>เงินบริจาคเพื่อการกุศล</option><option>ค่ารักษาพยาบาล</option><option>ค่าใช้จ่ายทางธุรกิจ</option><option>การศึกษา</option><option>อื่น ๆ</option></select></div>
-            </div>
-            <div class="actions"><button class="btn primary" id="saveReceipt">บันทึกใบเสร็จ</button><button class="btn" id="cancelReceipt">ยกเลิก</button></div>
-          </div>
-        </div>
-        <div class="panel"><h2>ใบเสร็จที่บันทึกไว้ <span class="pill" id="receiptCount">0</span></h2><p class="sub">รูปภาพจะอยู่ในเบราว์เซอร์นี้ หากล้างข้อมูลเบราว์เซอร์ รูปภาพอาจถูกลบ โปรดส่งออกหรือสำรองเอกสารสำคัญแยกไว้</p><div id="receiptList" class="receipt-list"><div class="empty">ยังไม่มีภาพใบเสร็จที่บันทึกไว้</div></div></div>
-      </section>
-
-      <section class="page" id="summary">
-        <div class="panel">
-          <h2>สรุปภาษี</h2><p class="sub">ภาพรวมผลประเมินล่าสุดและรายการใบเสร็จที่บันทึกไว้ สามารถพิมพ์หรือบันทึกเป็น PDF ได้</p>
-          <div class="resultgrid">
-            <div class="stat"><span>ปีภาษี</span><strong>2026</strong></div>
-            <div class="stat"><span>Receipts saved</span><strong id="sumReceipts">0</strong></div>
-            <div class="stat"><span>ยอดรวมใบเสร็จ</span><strong id="sumจำนวนเงิน">$0.00</strong></div>
-          </div>
-          <div class="resultbox" id="summaryResult">คำนวณภาษีก่อน เพื่อดูผลประเมินล่าสุดที่นี่</div>
-          <h3 style="color:var(--navy);margin-top:22px">รายการใบเสร็จ</h3>
-          <div class="tablewrap"><table><thead><tr><th>วันที่</th><th>รายละเอียด</th><th>หมวดหมู่</th><th>จำนวนเงิน</th></tr></thead><tbody id="receiptTable"><tr><td colspan="4">ยังไม่มีใบเสร็จที่บันทึกไว้</td></tr></tbody></table></div>
-          <div class="actions"><button class="btn primary" onclick="window.print()">พิมพ์ / บันทึกเป็น PDF</button><button class="btn" id="exportData">ส่งออกรายการใบเสร็จ (CSV)</button></div>
-        </div>
-      </section>
-
-      <section class="page" id="guidance">
-        <div class="panel">
-          <h2>คำแนะนำสำคัญ</h2><p class="sub">ใช้เครื่องมือนี้เพื่อจัดระเบียบข้อมูลและประเมินภาษีเบื้องต้นเท่านั้น</p>
-          <h3>สิ่งที่เครื่องคำนวณนี้ครอบคลุม</h3><p>ระบบใช้อัตราภาษีเงินได้รัฐบาลกลางแบบขั้นบันไดปี 2026 กับรายได้ที่ต้องเสียภาษีแบบประมาณการ โดยใช้ค่าลดหย่อนมาตรฐานปี 2026 หรือยอดค่าลดหย่อนตามรายการที่คุณกรอก</p>
-          <h3>สิ่งที่ระบบนี้ยังไม่ครอบคลุม</h3><p>ระบบไม่ได้ตรวจสอบสิทธิ์ในการยื่นแบบ สถานะผู้ที่อยู่ในอุปการะ สถานะผู้มีถิ่นที่อยู่ กฎเกี่ยวกับรายได้จากต่างประเทศ ภาษีประกอบอาชีพอิสระ ภาษีประกันสังคมและ Medicare ภาษีขั้นต่ำทางเลือก ภาษีรายได้จากการลงทุนสุทธิ ค่าลดหย่อนพิเศษ การทยอยลดสิทธิ์ หรือเครดิตภาษีทั้งหมด ภาพใบเสร็จไม่ได้ถือเป็นค่าลดหย่อนภาษีโดยอัตโนมัติ</p>
-          <h3>ปกป้องข้อมูลส่วนบุคคล</h3><p>ภาพใบเสร็จจัดเก็บในฐานข้อมูลภายในเบราว์เซอร์ และไม่ได้ส่งไปยังบริการของ IRS ไม่ควรใช้เครื่องสาธารณะหรืออุปกรณ์ที่ใช้ร่วมกับผู้อื่นเพื่อเก็บเอกสารการเงินส่วนตัว เว็บไซต์นี้ไม่ขอหมายเลขประกันสังคมสหรัฐฯ (SSN) เลขบัญชีธนาคาร หรือข้อมูลการชำระเงิน</p>
-          <h3>แหล่งข้อมูลทางการ</h3>
-          <p><a href="https://www.irs.gov/individuals" target="_blank" rel="noopener">IRS — ข้อมูลสำหรับบุคคลทั่วไป</a><br><a href="https://www.irs.gov/publications/p505" target="_blank" rel="noopener">เอกสาร IRS ฉบับ 505 — ภาษีหัก ณ ที่จ่ายและภาษีโดยประมาณ</a><br><a href="https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers" target="_blank" rel="noopener">IRS — การปรับปรุงภาษีปี 2026</a></p>
-          <p class="sub">หากคุณอายุต่ำกว่า 18 ปี ควรให้ผู้ปกครองช่วยตรวจสอบเอกสารภาษีและพิจารณาว่าจำเป็นต้องยื่นแบบหรือไม่</p>
-        </div>
-      </section>
-    </div>
-  </div>
-</main>
-<section class="sources" aria-labelledby="sources-title" style="max-width:1100px;margin:28px auto;padding:22px;background:#fff;border:1px solid #e5e7eb;border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,.05)">
-  <h2 id="sources-title" style="margin:0 0 8px;color:#172554;font-size:1.25rem">แหล่งข้อมูลอ้างอิง (Official IRS Sources)</h2>
-  <p style="margin:0 0 14px;color:#64748b;line-height:1.65">ข้อมูลประกอบการคำนวณภาษีปี 2026 อ้างอิงจากเว็บไซต์ทางการของ Internal Revenue Service (IRS) โปรดตรวจสอบข้อมูลล่าสุดก่อนนำไปใช้จริง</p>
-  <ul style="margin:0;padding-left:22px;line-height:1.9">
-    <li><a href="https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers" target="_blank" rel="noopener noreferrer">IRS – Tax inflation adjustments and 2026 standard deduction</a> — ข้อมูลค่าลดหย่อนมาตรฐานและอัตราภาษีปี 2026</li>
-    <li><a href="https://www.irs.gov/irb/2025-45_IRB" target="_blank" rel="noopener noreferrer">IRS – Internal Revenue Bulletin 2025-45</a> — ตารางอัตราภาษีและรายการปรับปรุงสำหรับปีภาษี 2026</li>
-    <li><a href="https://www.irs.gov/publications/p505" target="_blank" rel="noopener noreferrer">IRS Publication 505 – Tax Withholding and Estimated Tax</a> — คำอธิบายเรื่องภาษีหัก ณ ที่จ่ายและภาษีประมาณการ</li>
-    <li><a href="https://www.irs.gov/individuals/tax-withholding-estimator" target="_blank" rel="noopener noreferrer">IRS Tax Withholding Estimator</a> — เครื่องมือคำนวณภาษีหัก ณ ที่จ่ายอย่างเป็นทางการ</li>
-  </ul>
-  <p style="margin:14px 0 0;color:#92400e;background:#fffbeb;padding:10px 12px;border-radius:10px;line-height:1.6">หมายเหตุ: เครื่องมือนี้เป็นตัวช่วยประมาณการเพื่อการศึกษา ไม่ใช่ระบบยื่นแบบหรือชำระภาษีของ IRS และอาจไม่ครอบคลุมเครดิต ข้อยกเว้น หรือสถานการณ์ภาษีทุกประเภท</p>
-</section>
-<footer class="footer">ผู้ช่วยคำนวณภาษีเป็นโครงการอิสระเพื่อการศึกษา ไม่มีส่วนเกี่ยวข้องหรือได้รับการรับรองจากกระทรวงการคลังสหรัฐฯ หรือกรมสรรพากรสหรัฐฯ (IRS) กฎภาษีอาจเปลี่ยนแปลงได้ ตั้งค่าข้อมูลสำหรับปีภาษี 2026</footer>
-
+<div id="wrap">
+<canvas id="c"></canvas>
+<div id="hud"><span id="t"></span><span>เลือด <meter id="hp" min="0" max="100" low="35" high="65" optimum="100" value="100" style="width:80px"></meter></span><span id="s"></span></div>
+<div id="msg"></div>
+<div class="pad" style="left:12px"><button data-k="l">ซ้าย</button><button data-k="r">ขวา</button></div>
+<div class="pad" style="right:12px"><button data-k="d">ดริฟต์</button><button data-k="v">ถอย</button><button data-k="b">เบรก</button></div>
+<div id="menu">
+<h1>ตุ๊กตุ๊กซิ่ง</h1>
+<p id="info">จอดในวงสีชมพูเพื่อรับผู้โดยสาร แล้วตามลูกศรเหลืองไปจอดส่งในวงสีเหลือง<br>เฉียดรถและดริฟต์เพื่อเพิ่มคอมโบ ปล่อยดริฟต์แล้วได้แรงพุ่ง<br>ชนแล้วเสียเลือด ส่งผู้โดยสารสำเร็จได้เลือดคืน รถช่วยเบรกให้ในวงรับส่ง</p>
+<p>คีย์บอร์ด: WASD หรือลูกศร, R เบรก, S หรือลูกศรลง ถอยหลัง, Space ดริฟต์, H บีบแตร<br>มือถือ: เร่งให้อัตโนมัติ</p>
+<button id="go">สตาร์ทเครื่อง</button>
+</div>
+</div>
 <script>
-const $ = id => document.getElementById(id);
-const money = n => new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(Number.isFinite(n)?n:0);
-const standard = {single:16100,mfs:16100,mfj:32200,qss:32200,hoh:24150};
-// 2026 ordinary federal income tax brackets. Thresholds are taxable income.
-const brackets = {
- single:[[12400,.10],[50400,.12],[105700,.22],[201775,.24],[256225,.32],[640600,.35],[Infinity,.37]],
- mfs:[[12400,.10],[50400,.12],[105700,.22],[201775,.24],[256225,.32],[640600,.35],[Infinity,.37]],
- mfj:[[24800,.10],[100800,.12],[211400,.22],[403550,.24],[512450,.32],[768700,.35],[Infinity,.37]],
- qss:[[24800,.10],[100800,.12],[211400,.22],[403550,.24],[512450,.32],[768700,.35],[Infinity,.37]],
- hoh:[[17700,.10],[67450,.12],[105700,.22],[201750,.24],[256200,.32],[640600,.35],[Infinity,.37]]
-};
-let latest = null;
-function progressiveTax(income,status){
- let lower=0,total=0,rate=0;
- for(const [upper,r] of brackets[status]){
-   if(income>lower){const portion=Math.min(income,upper)-lower;total+=portion*r;if(income<=upper){rate=r;break;}}
-   lower=upper;rate=r;
- }
- return {tax:total,rate};
+const $=id=>document.getElementById(id),cv=$('c'),g=cv.getContext('2d');
+const B=420,R=130,N=6,W=N*B+R;
+const K={};let touch=matchMedia('(pointer:coarse)').matches;
+if(touch)document.body.classList.add('touch');
+const map={ArrowUp:'u',KeyW:'u',ArrowDown:'v',KeyS:'v',ArrowLeft:'l',KeyA:'l',ArrowRight:'r',KeyD:'r',Space:'d',KeyR:'b'};
+onkeydown=e=>{if(map[e.code]){K[map[e.code]]=1;e.preventDefault()}if(e.code==='KeyH'){beep(330,.3);say('ปี๊นๆ!')}};
+onkeyup=e=>{if(map[e.code])K[map[e.code]]=0};
+document.querySelectorAll('[data-k]').forEach(b=>{b.onpointerdown=()=>K[b.dataset.k]=1;b.onpointerup=b.onpointerleave=b.onpointercancel=()=>K[b.dataset.k]=0});
+let ac;function beep(f,d){if(!ac)return;const o=ac.createOscillator(),v=ac.createGain();o.type='square';o.frequency.value=f;v.gain.value=.05;v.gain.exponentialRampToValueAtTime(.001,ac.currentTime+d);o.connect(v).connect(ac.destination);o.start();o.stop(ac.currentTime+d)}
+const rnd=(a,b)=>a+Math.random()*(b-a),pick=a=>a[Math.random()*a.length|0];
+const who=['พนักงานออฟฟิศ','นักท่องเที่ยว','ยูทูบเบอร์','คุณป้าตลาดนัด','คุณลุงรีบไปวัด'];
+const yell=['เร็วอีกพี่!','โค้งนี้ใจหาย!','สุดยอดดด!','ของหนูจะหล่น!'];
+let p,cars,boxes,fare,time,cash,combo,ct,trips,shake,run=false,msgT=0;
+function say(s){$('msg').textContent=s;msgT=1.8}
+function roadPoint(){const a=(Math.random()*(N+1)|0)*B+R/2,b=rnd(R,W-R);const o=pick([-38,38]);return Math.random()<.5?{x:a+o,y:b}:{x:b,y:a+o}}
+function newFare(){let q;do q=roadPoint();while(Math.hypot(q.x-p.x,q.y-p.y)<400||Math.hypot(q.x-p.x,q.y-p.y)>1100);fare={...q,on:false,name:pick(who)}}
+function newCar(){const h=Math.random()<.5,dir=pick([1,-1]),lane=(Math.random()*(N+1)|0)*B+R/2+dir*(h?30:-30);return{h,dir,lane,pos:rnd(0,W),v:rnd(90,170),c:pick(['#ff4f8b','#3ddc97','#4cc9f0','#f77f00']),near:0}}
+function reset(){p={x:3*B+R/2+30,y:3*B+R/2,a:-Math.PI/2,vx:0,vy:0,boost:0,drift:0,hp:100,inv:0,st:0};cars=Array.from({length:40},newCar);boxes=Array.from({length:90},()=>({...roadPoint(),vx:0,vy:0}));time=90;cash=0;combo=1;ct=0;trips=0;shake=0;newFare()}
+const inBlock=(x,y)=>x<0||y<0||x>W||y>W||(x%B>R&&y%B>R);
+function bump(n){combo=1;shake=.25;beep(90,.2);if(p.inv>0)return;p.hp-=n;p.inv=1.2}
+function addCombo(s){combo++;ct=4;say(s+' คอมโบ x'+combo);beep(440+combo*40,.1)}
+function update(dt){
+time-=dt;if(time<=0)return end();
+msgT-=dt;if(msgT<0)$('msg').textContent='';
+ct-=dt;if(ct<0)combo=1;shake=Math.max(0,shake-dt);
+let fx=Math.cos(p.a),fy=Math.sin(p.a),f=p.vx*fx+p.vy*fy,s=-p.vx*fy+p.vy*fx;
+if(K.b)f=Math.sign(f)*Math.max(0,Math.abs(f)-900*dt);else if(K.v)f=f>0?Math.max(0,f-900*dt):f-250*dt;else if(K.u||touch)f+=380*dt;
+const max=p.boost>0?480:330;p.inv-=dt;if(Math.hypot(fare.x-p.x,fare.y-p.y)<70)f*=Math.exp(-4*dt);f=Math.max(-130,Math.min(max,f*(1-.35*dt)));
+if(p.boost>0){p.boost-=dt;f+=500*dt}
+const turn=(K.r?1:0)-(K.l?1:0);
+p.st+=(turn-p.st)*Math.min(1,dt*10);p.a+=p.st*(K.d?3.4:2.4)*dt*Math.max(-1,Math.min(1,f/70));
+if(!turn&&!K.d&&f>60){const q=Math.round(p.a/(Math.PI/2))*Math.PI/2;if(Math.abs(q-p.a)<.35)p.a+=(q-p.a)*Math.min(1,dt*3)}
+s*=Math.exp(-(K.d?2.5:14)*dt);
+if(K.d&&turn&&f>180)p.drift+=dt;else{if(p.drift>.45){p.boost=.9;addCombo('ดริฟต์พุ่ง!')}p.drift=0}
+p.vx=fx*f-fy*s;p.vy=fy*f+fx*s;
+const nx=p.x+p.vx*dt,ny=p.y+p.vy*dt;
+const hit=(x,y)=>[[14,0],[-14,0],[0,14],[0,-14]].some(([a,b])=>inBlock(x+a,y+b));
+if(!hit(nx,p.y))p.x=nx;else{if(Math.abs(p.vx)>220)bump(8);p.vx*=-.3}
+if(!hit(p.x,ny))p.y=ny;else{if(Math.abs(p.vy)>220)bump(8);p.vy*=-.3}
+const sp=Math.hypot(p.vx,p.vy);
+for(const c of cars){c.pos=(c.pos+c.v*c.dir*dt+W)%W;c.x=c.h?c.pos:c.lane;c.y=c.h?c.lane:c.pos;
+const d=Math.hypot(c.x-p.x,c.y-p.y);
+if(d<32){const ux=(p.x-c.x)/(d||1),uy=(p.y-c.y)/(d||1);if(!c.hit)bump(15);c.hit=1;c.near=0;p.vx=ux*170;p.vy=uy*170}
+else{if(d<58&&sp>220&&!c.hit)c.near=1;if(d>75){if(c.near)addCombo('เฉียด!');c.near=0;c.hit=0}}}
+for(const b of boxes){if(Math.hypot(b.x-p.x,b.y-p.y)<24&&sp>40){b.vx=p.vx*1.3+rnd(-90,90);b.vy=p.vy*1.3+rnd(-90,90);beep(160,.05)}b.x+=b.vx*dt;b.y+=b.vy*dt;b.vx*=.94;b.vy*=.94}
+if(Math.hypot(fare.x-p.x,fare.y-p.y)<65&&sp<140){
+if(!fare.on){const from={x:p.x,y:p.y};newFare();fare.on=true;fare.dist=Math.hypot(fare.x-from.x,fare.y-from.y);fare.left=fare.dist/150+8;say(fare.name+' ขึ้นรถแล้ว ไปเลย!');beep(660,.2)}
+else{const pay=Math.round((35+fare.dist/10+Math.max(0,fare.left)*5)*(1+(combo-1)*.2));cash+=pay;trips++;time+=12;p.hp=Math.min(100,p.hp+20);say('ส่งถึงแล้ว +฿'+pay+' และเวลา +12 วิ');beep(880,.35);newFare()}}
+if(fare.on){fare.left-=dt;if(fare.left<0){say('ช้าไป! ผู้โดยสารลงแล้ว');combo=1;newFare()}else if(sp>310&&msgT<0)say(pick(yell))}
+$('hp').value=p.hp;if(p.hp<=0)end();
 }
-function calculate(){
- const income=Number($('income').value),adjust=Number($('adjustments').value),credits=Number($('credits').value),withheld=Number($('withheld').value);
- const itemized=Number($('itemized').value),status=$('status').value,kind=$('deductionType').value;
- const vals=[income,adjust,credits,withheld,itemized];
- if(vals.some(v=>!Number.isFinite(v)||v<0)){ $('calcError').textContent='โปรดกรอกจำนวนเงินให้ถูกต้องและต้องไม่ติดลบ';$('calcError').classList.remove('hidden');return; }
- $('calcError').classList.add('hidden');
- const agi=Math.max(0,income-adjust),deduction=kind==='standard'?standard[status]:itemized;
- const taxable=Math.max(0,agi-deduction),raw=progressiveTax(taxable,status).tax;
- const tax=Math.max(0,raw-credits),balance=tax-withheld;
- latest={income,agi,deduction,taxable,raw,credits,tax,withheld,balance,status};
- $('taxableOut').textContent=money(taxable);$('taxOut').textContent=money(tax);$('balanceOut').textContent=money(Math.abs(balance));
- $('balanceOut').className=balance>0?'negative':'positive';
- $('grossLine').textContent=money(income);$('agiLine').textContent=money(agi);$('deductionLine').textContent=money(deduction);
- $('beforeCreditLine').textContent=money(raw);$('creditLine').textContent=money(credits);$('afterCreditLine').textContent=money(tax);$('withheldLine').textContent=money(withheld);
- $('balanceLine').textContent=(balance>0?'ยอดประมาณการ potentially due: ':balance<0?'ยอดที่อาจชำระเกิน: ':'ยอดภาษีคงเหลือโดยประมาณ: ')+money(Math.abs(balance));
- $('summaryResult').innerHTML=`<div class="resultline"><span>Estimated taxable income</span><strong>${money(taxable)}</strong></div><div class="resultline"><span>Estimated tax after entered credits</span><strong>${money(tax)}</strong></div><div class="resultline"><span>ภาษีที่ถูกหัก / ชำระไว้แล้ว</span><strong>${money(withheld)}</strong></div><div class="resultline"><span>${balance>0?'Potential amount due':balance<0?'Potential overpayment':'ยอดภาษีคงเหลือโดยประมาณ'}</span><strong>${money(Math.abs(balance))}</strong></div>`;
+function draw(){
+const w=cv.clientWidth,h=cv.clientHeight,d=devicePixelRatio||1;
+if(cv.width!==(w*d|0)||cv.height!==(h*d|0)){cv.width=w*d;cv.height=h*d}
+g.setTransform(d,0,0,d,0,0);g.fillStyle='#3b3855';g.fillRect(0,0,w,h);
+const z=Math.max(.6,Math.min(1,w/800));
+g.translate(w/2+rnd(-8,8)*shake*4,h/2);g.scale(z,z);g.translate(-p.x-p.vx*.25,-p.y-p.vy*.25);
+g.strokeStyle='#fff6e055';g.lineWidth=3;g.setLineDash([22,22]);
+for(let i=0;i<=N;i++){const a=i*B+R/2;g.beginPath();g.moveTo(0,a);g.lineTo(W,a);g.moveTo(a,0);g.lineTo(a,W);g.stroke()}
+g.setLineDash([]);g.textAlign='center';g.textBaseline='middle';
+const names=['ตลาดนัด','ออฟฟิศ','สตรีทฟู้ด','วัด','ห้าง','ร้านชำ'];
+for(let i=0;i<N;i++)for(let j=0;j<N;j++){const x=i*B+R,y=j*B+R,s=B-R,k=(i*3+j*5)%6;
+g.fillStyle='#d9a05b';g.fillRect(x,y,s,s);g.fillStyle=['#7b4fa3','#2f6f8f','#b8425f','#c9822b','#35806a','#595aa8'][k];g.fillRect(x+14,y+14,s-28,s-28);
+g.fillStyle='#fff6e0';g.font='600 30px Mitr';g.fillText(names[k],x+s/2,y+s/2)}
+g.fillStyle='#c68b4e';for(const b of boxes)g.fillRect(b.x-7,b.y-7,14,14);
+for(const c of cars){g.fillStyle=c.c;const a=c.h?46:24,b=c.h?24:46;g.fillRect(c.x-a/2,c.y-b/2,a,b)}
+const col=fare.on?'#ffd23f':'#ff4f8b';
+g.strokeStyle=col;g.lineWidth=7;g.beginPath();g.arc(fare.x,fare.y,46+Math.sin(time*6)*4,0,7);g.stroke();
+g.fillStyle=col;g.font='600 18px Mitr';g.fillText(fare.on?'ส่งตรงนี้':fare.name,fare.x,fare.y-66);
+if(!fare.on){g.beginPath();g.arc(fare.x,fare.y,10,0,7);g.fill()}
+g.save();g.translate(p.x,p.y);g.rotate(p.a);
+if(p.boost>0){g.fillStyle='#ff9f1c';g.fillRect(-38-rnd(0,10),-6,18,12)}
+g.fillStyle='#000';g.fillRect(-20,-17,11,6);g.fillRect(-20,11,11,6);g.fillRect(13,-3,11,6);
+g.fillStyle='#1769d1';g.fillRect(-21,-13,34,26);g.fillRect(13,-7,9,14);
+g.fillStyle='#ffd23f';g.fillRect(-15,-11,22,22);
+if(K.b){g.fillStyle='#ff1f3d';g.fillRect(-25,-12,5,7);g.fillRect(-25,5,5,7)}
+if(fare.on){g.fillStyle='#ff4f8b';g.beginPath();g.arc(-9,0,6,0,7);g.fill()}
+g.restore();
+g.save();g.translate(p.x,p.y);g.rotate(Math.atan2(fare.y-p.y,fare.x-p.x));
+g.fillStyle=col;g.strokeStyle='#000';g.lineWidth=3;g.beginPath();g.moveTo(105,0);g.lineTo(72,-22);g.lineTo(72,-9);g.lineTo(46,-9);g.lineTo(46,9);g.lineTo(72,9);g.lineTo(72,22);g.closePath();g.fill();g.stroke();g.restore();
+$('t').textContent='เวลา '+Math.ceil(Math.max(0,time))+(fare.on?' | ผู้โดยสาร '+Math.ceil(fare.left):'');
+$('s').textContent='฿'+cash+(combo>1?' x'+combo:'');
 }
-$('calculate').addEventListener('click',calculate);
-$('deductionType').addEventListener('change',()=>{$('itemizedField').style.display=$('deductionType').value==='itemized'?'flex':'none';});
-$('reset').addEventListener('click',()=>{ $('income').value=0;$('adjustments').value=0;$('credits').value=0;$('withheld').value=0;$('itemized').value=0;$('status').value='single';$('deductionType').value='standard';$('itemizedField').style.display='none';calculate();});
-document.querySelectorAll('.navbtn').forEach(btn=>btn.addEventListener('click',()=>{
- document.querySelectorAll('.navbtn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
- document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(btn.dataset.page).classList.add('active');
- if(btn.dataset.page==='summary')renderReceipts();
-}));
-
-// Receipt photos are stored in IndexedDB on this device only.
-let db;
-const request=indexedDB.open('TaxAssistantReceipts',1);
-request.onupgradeneeded=e=>{const d=e.target.result;if(!d.objectStoreNames.contains('receipts'))d.createObjectStore('receipts',{keyPath:'id',autoIncrement:true});};
-request.onsuccess=e=>{db=e.target.result;renderReceipts();};
-request.onerror=()=>{$('receiptList').innerHTML='<div class="empty">Local storage is unavailable in this browser.</div>';};
-let pendingImage=null;
-function chooseImage(file){
- if(!file)return;
- if(!file.type.startsWith('image/')){alert('โปรดเลือกไฟล์รูปภาพ');return;}
- if(file.size>12*1024*1024){alert('โปรดเลือกรูปภาพที่มีขนาดเล็กกว่า 12 MB');return;}
- const reader=new FileReader();
- reader.onload=()=>{pendingImage=reader.result;$('receiptForm').classList.remove('hidden');$('rวันที่').value=new วันที่().toISOString().slice(0,10);};
- reader.readAsDataURL(file);
-}
-$('cameraInput').addEventListener('change',e=>chooseImage(e.target.files[0]));
-$('fileInput').addEventListener('change',e=>chooseImage(e.target.files[0]));
-$('cancelReceipt').addEventListener('click',()=>{pendingImage=null;$('receiptForm').classList.add('hidden');$('cameraInput').value='';$('fileInput').value='';});
-$('saveReceipt').addEventListener('click',()=>{
- if(!pendingImage||!db)return;
- const amount=Number($('rจำนวนเงิน').value||0);
- if(amount<0||!Number.isFinite(amount)){alert('โปรดกรอกจำนวนเงินให้ถูกต้อง');return;}
- const item={name:$('rName').value.trim()||'Receipt',date:$('rวันที่').value,amount,category:$('rหมวดหมู่').value,image:pendingImage};
- const tx=db.transaction('receipts','readwrite');tx.objectStore('receipts').add(item);
- tx.oncomplete=()=>{pendingImage=null;$('receiptForm').classList.add('hidden');$('rName').value='';$('rจำนวนเงิน').value='';$('cameraInput').value='';$('fileInput').value='';renderReceipts();};
- tx.onerror=()=>alert('ไม่สามารถบันทึกใบเสร็จได้ พื้นที่จัดเก็บของเบราว์เซอร์อาจเต็ม');
-});
-function getReceipts(){return new Promise((resolve,reject)=>{if(!db){resolve([]);return;}const tx=db.transaction('receipts','readonly'),r=tx.objectStore('receipts').getAll();r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});}
-async function renderReceipts(){
- const items=await getReceipts();$('receiptCount').textContent=items.length;$('sumReceipts').textContent=items.length;
- const total=items.reduce((s,x)=>s+Number(x.amount||0),0);$('sumจำนวนเงิน').textContent=money(total);
- $('receiptList').innerHTML=items.length?items.slice().reverse().map(x=>`<article class="receipt"><img src="${x.image}" alt="Receipt photo"><div class="receipt-body"><strong>${escapeHtml(x.name)}</strong><small>${escapeHtml(x.date||'No date')} · ${escapeHtml(x.category)}</small><p style="margin:6px 0 0;font-weight:700">${money(x.amount)}</p><button class="btn" onclick="deleteReceipt(${x.id})">ลบ</button></div></article>`).join(''):'<div class="empty">ยังไม่มีภาพใบเสร็จที่บันทึกไว้</div>';
- $('receiptTable').innerHTML=items.length?items.map(x=>`<tr><td>${escapeHtml(x.date||'—')}</td><td>${escapeHtml(x.name)}</td><td>${escapeHtml(x.category)}</td><td>${money(x.amount)}</td></tr>`).join(''):'<tr><td colspan="4">ยังไม่มีใบเสร็จที่บันทึกไว้</td></tr>';
-}
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-async function deleteReceipt(id){if(!confirm('ต้องการลบใบเสร็จนี้หรือไม่?'))return;const tx=db.transaction('receipts','readwrite');tx.objectStore('receipts').delete(id);tx.oncomplete=renderReceipts;}
-$('exportData').addEventListener('click',async()=>{
- const items=await getReceipts(),rows=[['วันที่','รายละเอียด','หมวดหมู่','จำนวนเงิน USD'],...items.map(x=>[x.date,x.name,x.category,x.amount])];
- const csv=rows.map(row=>row.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
- const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='receipt-register.csv';a.click();URL.revokeObjectURL(a.href);
-});
-calculate();
+function end(){run=false;let best=0;try{best=+localStorage.tukbest||0;if(cash>best)localStorage.tukbest=cash}catch(e){}
+$('info').textContent=(p.hp<=0?'รถพังแล้ว!':'หมดเวลา!')+' ได้เงิน ฿'+cash+' ส่ง '+trips+' เที่ยว สถิติสูงสุด ฿'+Math.max(best,cash);$('go').textContent='ขับอีกรอบ';$('menu').style.display='flex'}
+let last=0;function loop(t){const dt=Math.min(.033,(t-last)/1000||0);last=t;if(run)update(dt);draw();requestAnimationFrame(loop)}
+$('go').onclick=()=>{try{ac=ac||new AudioContext()}catch(e){}for(const k in K)K[k]=0;reset();$('hp').value=100;run=true;$('menu').style.display='none';$('go').blur()};
+reset();requestAnimationFrame(loop);
 </script>
-</body>
-</html>
+
+</body></html>
